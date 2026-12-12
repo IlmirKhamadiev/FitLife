@@ -14,8 +14,10 @@ bmi = (user_weight) / (user_height) ** 2
 # Подсчет воды
 water_needed = user_weight * RECCOM_MAINTAIN_WAT_BAL / ML_PER_L
 # 4. Вывод результата
-print(f'''Отчет для пользователя: {user_name}, ({int(user_age)} г.)
-Твой Индекс Массы Тела: {bmi:.1f}
-Рекомендуемая норма воды: {water_needed:.2f}л. в день
-
-Расчет окончен. Будьте здоровы!''')
+print(
+    f"Отчет для пользователя: {user_name}, ({int(user_age)} г.)\n"
+    f"Твой Индекс Массы Тела: {bmi:.1f}\n"
+    f"Рекомендуемая норма воды: {water_needed:.2f}л. в день\n"
+    f"\n"
+    f"Расчет окончен. Будьте здоровы!)"
+)
